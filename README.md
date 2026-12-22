@@ -46,6 +46,6 @@ Subtracting `depth` makes the AI prefer winning sooner and losing later. On the 
 
 ## Possible improvements
 
-- Let the player choose X or O
+- Let the player choose X or O (completed)
 - Add difficulty levels (for example a depth-limited AI)
 - Make a design for the layout
